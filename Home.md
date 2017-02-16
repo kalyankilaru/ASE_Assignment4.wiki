@@ -1,14 +1,15 @@
-# Welcome to the ASE_Assignment4 wiki!
+## Welcome to the ASE_Assignment4 wiki!
 
-The main objective of this assignment is to provide an overview on creating a native android application using android studio. The application uses the help of "Speech to Text Google API" to convert the speech of the user to text. The speech made by the user is taken as input and is converted to text,which is then displayed on the screen.
+The main objective of this assignment is to provide an overview on creating a native android application using android studio. The application uses the help of "Speech to Text Google API" to convert the speech of the user to text. The speech made by the user is taken as input and is converted to text, which is then displayed on the screen.
 
-# Android Application 
+## Android Application 
 
 ### Application:
 
 The app icon is the image given to the android application and in the menu the app looks like below.
 
 ![appicon](https://github.com/kalyankilaru/ASE_Assignment4/blob/master/Documentation/Screenshots/appicon.png)
+
 
 ![apps search](https://github.com/kalyankilaru/ASE_Assignment4/blob/master/Documentation/Screenshots/appsearch.png)
 
@@ -18,6 +19,7 @@ On launching the application,the first screen is the Login page.
 Initially, any new user must register into the application by adding their Username/Email address and setting up a password.
 
 ![Sign in](https://github.com/kalyankilaru/ASE_Assignment4/blob/master/Documentation/Screenshots/signin.png)
+
 
 ![Sign in Error](https://github.com/kalyankilaru/ASE_Assignment4/blob/master/Documentation/Screenshots/signinerror.png)
 
@@ -30,6 +32,7 @@ This screen consists of the basic details like Username,Email and password. Once
 If the user does not enter valid details then the Error message will be display. It checks for a proper Email address, both password and confirm password are equal and also all the fields are not empty.
 
 ![Sign up error](https://github.com/kalyankilaru/ASE_Assignment4/blob/master/Documentation/Screenshots/signuperror.png)
+
 
 ![Sign up Error2](https://github.com/kalyankilaru/ASE_Assignment4/blob/master/Documentation/Screenshots/signuperror2.png)
 
